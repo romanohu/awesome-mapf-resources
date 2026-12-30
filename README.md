@@ -179,6 +179,10 @@ Tomoki Arita, Keisuke Okumura \
 Bojie Shen, Yue Zhang, Zhe Chen, Daniel Harabor \
 2026, [[arXiv](https://arxiv.org/abs/2603.07891)]
 
+**Distributed Local Guidance for High-Performance MAPF** (DLG)\
+Haruki Watanabe, Keisuke Okumura \
+2027 (AAMAS, accepted), [[arXiv](https://arxiv.org/abs/2612.12689)] [[code](https://github.com/tiffanyandcom/dlg)]
+
 **db-CBS: Discontinuity-Bounded Conflict-Based Search for Multi-Robot Kinodynamic Motion Planning** (db-CBS) \
 Akmaral Moldagalieva, Joaquim Ortiz-Haro, Marc Toussaint, Wolfgang Hönig \
 2024, [[IEEE](https://doi.org/10.1109/ICRA57147.2024.10610999)] [[arXiv](https://arxiv.org/abs/2309.16445)] [[code](https://github.com/IMRCLab/db-CBS)]
