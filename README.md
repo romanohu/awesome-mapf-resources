@@ -275,6 +275,10 @@ Chengyang He, Tanishq Duhan, Gadiel Sznaier Camps, Fangyuan Wang, Yuhong Cao, Ji
 Valeriy Vyaltsev, Anton Andreychuk, Taisia Zlotnikova, Konstantin Yakovlev, Aleksandr Panov, Alexey Skrynnik \
 2026, [[arXiv](https://arxiv.org/abs/2609.32019)] [[code](https://github.com/CognitiveAISystems/DMM)]
 
+**Map-Distribution Mixture-of-Experts for Multi-Agent Pathfinding** \
+Fumimaro Suzuki, Keisuke Okumura \
+2027 (AAMAS Findings, accepted), [[arXiv](https://arxiv.org/abs/2610.25991)] [[code](https://github.com/romanohu/MDMoE-MAPF)]
+
 ### Hybrid Approach
 
 **Learning to Resolve Conflicts for Multi-Agent Path Finding with Conflict-Based Search** (ML-guided CBS)\
